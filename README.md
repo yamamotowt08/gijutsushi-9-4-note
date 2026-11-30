@@ -11,8 +11,8 @@
 
 ページ：https://yamamotowt08.github.io/gijutsushi-9-4-note/
 
-Windows アプリ版（EXE 1 つ、インストール不要）：https://github.com/yamamotowt08/gijutsushi-9-4-note/releases/latest
-`GijutsushiNote.zip` を展開して「技術士9-4_答案ノート.exe」をダブルクリック。印刷用 Word も中に入っています。
+Windows アプリ版（インストール不要）：https://github.com/yamamotowt08/gijutsushi-9-4-note/releases/latest
+`GijutsushiNote.zip` を右クリック →「すべて展開」でフォルダごと取り出し、中の「技術士9-4_答案ノート.exe」をダブルクリック（EXE だけを取り出すと動きません）。印刷用 Word もフォルダに入っています。
 
 印刷用 Word 版（A4）：
 - **統合版（必須科目＋選択科目、71ページ）**：[gijutsushi-9-4-merged-all.docx](gijutsushi-9-4-merged-all.docx)
